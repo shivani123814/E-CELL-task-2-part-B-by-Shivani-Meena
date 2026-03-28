@@ -1,0 +1,91 @@
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: linear-gradient(135deg,#141e30,#243b55);
+
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    background:#1e293b;
+    padding:25px;
+    width:350px;
+
+    border-radius:12px;
+    text-align:center;
+
+    color:white;
+
+    box-shadow:0px 10px 30px rgba(0,0,0,0.5);
+}
+
+h2{
+    margin-bottom:5px;
+}
+
+.info{
+    color:#cbd5e1;
+    margin-bottom:20px;
+}
+
+/* input */
+input{
+    width:100%;
+    padding:12px;
+
+    border-radius:8px;
+    border:1px solid #334155;
+
+    background:#020617;
+    color:white;
+
+    margin-bottom:15px;
+}
+
+/* buttons container */
+.buttons{
+    display:flex;
+    gap:10px;
+}
+
+/* guess button */
+button{
+    flex:1;
+    padding:12px;
+
+    border:none;
+    border-radius:8px;
+
+    background:linear-gradient(to right,#00c6ff,#0072ff);
+    color:white;
+
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+/* restart button */
+.restart{
+    background:linear-gradient(to right,#ff512f,#dd2476);
+}
+
+/* message */
+#message{
+    margin-top:15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+/* attempts */
+#attempts{
+    margin-top:5px;
+    color:#94a3b8;
+}
